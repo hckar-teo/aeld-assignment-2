@@ -71,7 +71,7 @@ make -C "$SCRIPT_DIR" CROSS_COMPILE=
 
 for i in $( seq 1 $NUMFILES)
 do
-	"$SCRIPT_DIR/../build/writer" -f "$WRITEDIR/${username}$i.txt" -t "$WRITESTR"
+	"$SCRIPT_DIR/writer" -f "$WRITEDIR/${username}$i.txt" -t "$WRITESTR"
 done
 
 OUTPUTSTRING=$("$SCRIPT_DIR/finder.sh" "$WRITEDIR" "$WRITESTR")
