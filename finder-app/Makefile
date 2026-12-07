@@ -2,7 +2,7 @@ CROSS_COMPILE ?=
 CC := $(CROSS_COMPILE)gcc
 CFLAGS ?= -Wall -Wextra -g
 
-OUTPUT_DIR := ../build
+OUTPUT_DIR := .
 TARGET := $(OUTPUT_DIR)/writer
 OBJS := $(OUTPUT_DIR)/writer.o
 
@@ -18,4 +18,4 @@ $(OUTPUT_DIR)/writer.o: writer.c
 	$(CC) $(CFLAGS) -c $< -o $@
 
 clean:
-	rm -f $(TARGET) $(OUTPUT_DIR)/*.o
+	rm -f $(TARGET) $(OBJS)
